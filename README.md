@@ -1,4 +1,4 @@
-# Dockerized 3-Tier E-Commerce Application: A Step-by-Step Guide
+# Snakecart
 
 In today's fast-paced development world, containerization has become a game-changer for building, deploying, and scaling applications. Docker, one of the most popular containerization tools, allows developers to package applications and their dependencies into lightweight, portable containers. In this blog post, I’ll walk you through how I dockerized a 3-tier e-commerce application using React for the frontend, Node.js/Express for the backend, and MySQL for the database.
 
